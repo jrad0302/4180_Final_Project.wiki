@@ -23,3 +23,10 @@ The second is a math-based game, wherein the player has to answer a mathematics 
 Once a game-over screen appears, the system will take the user back to the main menu, where they can select the next game they wish to play. This process will occur via Bluetooth on the user's personal device.
 
 
+## Project Parts List
+
+* Mbed LPC1768, https://www.sparkfun.com/products/9564
+* LCD Display: uLCD-144G2, https://www.sparkfun.com/products/11377
+* 4 Pushbuttons, https://www.sparkfun.com/products/97
+* MPR121 Capacitive Touch Keypad, https://www.sparkfun.com/products/retired/10250
+
