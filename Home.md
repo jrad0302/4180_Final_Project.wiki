@@ -42,6 +42,11 @@ Once a game-over screen appears, the system will take the user back to the main 
 | P29 | n/a | n/a |
 
 
+## Codebase
+
+`insert the code here`
+
+
 ## Future Planning
 
 Our first goal would be to include sound functionality for both the games; for instance, the snake and math game could have a general theme song while active, the math game could have correct and incorrect sounds, and a game over sound bite would be ideal too. 
