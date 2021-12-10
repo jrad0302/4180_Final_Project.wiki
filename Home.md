@@ -34,6 +34,12 @@ Once a game-over screen appears, the system will take the user back to the main 
 ## Connections and Schematic
 
 
+| Mbed | uLCD | Touchpad |
+| VU | n/a | n/a |
+| 5V | n/a | n/a |
+| P27 | n/a | n/a |
+| P28 | n/a | n/a |
+| P29 | n/a | n/a |
 
 
 ## Future Planning
