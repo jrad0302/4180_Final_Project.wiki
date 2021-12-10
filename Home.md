@@ -33,8 +33,8 @@ Once a game-over screen appears, the system will take the user back to the main 
 
 
 ## Connections
-Table of Pinouts
-
+Table of PinoutsU+000A
+U+000A
 | Mbed | uLCD | Touchpad |
 | VU | n/a | n/a |
 | 5V | n/a | n/a |
