@@ -1,7 +1,5 @@
 # Multi-Game Arcade System!
 
-***
-
 **Team Members: Johnathan Radcliff, Kenneth Holder, and Bryan Ortiz**
 **Georgia Institute of Technology**
 
@@ -9,4 +7,14 @@ Watch our video presentation!
 
 ## Project Idea
 
-***
+For our project, we decided to make an arcade system. We wanted it to have at least two games and a "main menu" feature that allows the user to select between the two games. We also wanted to incorporate Bluetooth controls for the game selection for the player's convenience.
+
+## Project Details
+
+The first is the classic "snake" game wherein the player has to control the movement of a virtual snake to increase its overall length as much as possible. Utilizing four pushbuttons on the breadboard, the player has to eat fruit (e.g. an apple) for the snake to grow and avoid the walls, otherwise, the snake will disappear and the game will end. The sprites for both the snake and the apple are non-rudimentary, and once the user increases the snake to the maximum length or touches a wall, a "game over" screen will appear.
+
+The second is a math-based game, wherein the player has to answer a mathematics question utilizing the number pad on the breadboard. The 12-digit number pad allows you to enter numbers 0-9 as well as backspace and a final "enter" button to submit your answer. If you submit an incorrect answer, another "game over" screen will appear.
+
+Once a game-over screen appears, the system will take the user back to the main menu, where they can select the next game they wish to play. This process will occur via Bluetooth on the user's personal device.
+
+
