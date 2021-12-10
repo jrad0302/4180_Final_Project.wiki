@@ -31,7 +31,7 @@ Once a game-over screen appears, the system will take the user back to the main 
 * MPR121 Capacitive Touch Keypad, https://www.sparkfun.com/products/retired/10250
 
 
-## Connections and Schematic
+## Connections
 
 
 | Mbed | uLCD | Touchpad |
