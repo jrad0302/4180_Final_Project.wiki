@@ -1,13 +1,18 @@
 # Multi-Game Arcade System!
 
 **Team Members: Johnathan Radcliff, Kenneth Holder, and Bryan Ortiz**
+
+
 **Georgia Institute of Technology**
 
+
 Watch our video presentation!
+
 
 ## Project Idea
 
 For our project, we decided to make an arcade system. We wanted it to have at least two games and a "main menu" feature that allows the user to select between the two games. We also wanted to incorporate Bluetooth controls for the game selection for the player's convenience.
+
 
 ## Project Details
 
