@@ -26,7 +26,22 @@ Once a game-over screen appears, the system will take the user back to the main 
 ## Project Parts List
 
 * Mbed LPC1768, https://www.sparkfun.com/products/9564
-* LCD Display: uLCD-144G2, https://www.sparkfun.com/products/11377
+* LCD Display, uLCD-144G2, https://www.sparkfun.com/products/11377
 * 4 Pushbuttons, https://www.sparkfun.com/products/97
 * MPR121 Capacitive Touch Keypad, https://www.sparkfun.com/products/retired/10250
 
+
+## Connections and Schematic
+
+
+
+
+## Future Planning
+
+Our first goal would be to include sound functionality for both the games; for instance, the snake and math game could have a general theme song while active, the math game could have correct and incorrect sounds, and a game over sound bite would be ideal too. 
+
+Our next goal would be to include more classic arcade games, such as PacMan, Frogger, Space Invaders, or Tetris. Unfortunately, due to the current setup of the system, the memory of the Mbed could not handle this amount of games so we would probably have to move to a Pi-based system for this.
+
+Another stretch goal would be to include multiplayer functionality for the math game so that two people could compete against each other in speed and accuracy for answering the questions provided
+
+Finally, we could add a leaderboard feature to the arcade machine so players can see high scores on both games as well as best reaction times for the math game specifically.
