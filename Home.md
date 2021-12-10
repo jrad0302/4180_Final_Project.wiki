@@ -29,6 +29,7 @@ Once a game-over screen appears, the system will take the user back to the main 
 * LCD Display, uLCD-144G2, https://www.sparkfun.com/products/11377
 * 4 Pushbuttons, https://www.sparkfun.com/products/97
 * MPR121 Capacitive Touch Keypad, https://www.sparkfun.com/products/retired/10250
+* Adafruit Bluefruit LE Module, https://www.adafruit.com/product/2479
 
 
 ## Connections
